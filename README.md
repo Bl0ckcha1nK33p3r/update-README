@@ -33,6 +33,6 @@
 - [Mail](mailto:esalexismosquera@gmail.com)
 - [Linkedin](https://www.linkedin.com/in/alexis-mosquera/)
 
-**22 day before 2027 ⏱**
+**21 day before 2027 ⏱**
 
-🤖 This README.md is updated with cruelty, by Bl0ckcha1nK33p3r ❤️
+🤖 This README.md is updated with horror, by Bl0ckcha1nK33p3r ❤️
